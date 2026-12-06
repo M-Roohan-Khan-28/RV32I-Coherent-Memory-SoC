@@ -26,10 +26,11 @@ staged program and 106-check different-address concurrent program, plus a
 acceptance order from completion and require busy contention and held
 invalidation. A bypassed bridge and inverted RAM write were detected with
 nonzero wrapper exits. See [new raw results and measured traces](reports/technical-completion-2026-11-07/)
-and [verification status](docs/VERIFICATION_STATUS.md). These are bounded
-local branch results, pending a new published locked aggregate.
+and [verification status](docs/VERIFICATION_STATUS.md). These are historical bounded branch results. The subsequent [locked eleven-project release](https://github.com/M-Roohan-Khan-28/AMBA-Protocol-Verification/blob/73e948a3f9f200b590421afe5893d055a000d33b/reports/technical-release-2026-11-08/RELEASE_SUMMARY.md) and the separate accepted UVM/SVA extension above retain their own tested source locks.
 
-## Reproduce
+## Historical portable reproduction
+
+For the current deterministic UVM/SVA milestone, use the [owned reproduction route](docs/DETERMINISTIC_UVM_SVA.md#reproduce-through-the-owned-execution-boundary). The original standalone launcher below remains preserved as historical portable tooling.
 
 On Windows with ModelSim Intel FPGA Starter Edition 2020.1:
 
