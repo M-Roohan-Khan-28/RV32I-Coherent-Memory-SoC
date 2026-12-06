@@ -2,6 +2,10 @@
 
 This repository preserves the [Talib reference project](https://github.com/sha1kh-talib/RISC-V-SoC-with-Coherent-Memory-Subsystem) and its Git history under Apache-2.0. The **tested milestone** is a bounded two-requester coherent word-memory subsystem in `rtl/coherent/coherent_word_memory.sv`, plus two inherited RV32I cores executing a small shared-memory program against it. The inherited full AXI/peripheral SoC remains experimental and is **not** included in the passing claim.
 
+## Deterministic UVM/SVA extension
+
+The [new owned verification adapter](docs/DETERMINISTIC_UVM_SVA.md) independently checks the bounded memory/bridge/core contract and preserves all seven original baselines. Its accepted detached candidate passed executor 32/32, integration 35/35 and 46/46 required substeps. Merged-source closeout is pending. The historical baseline launcher below remains preserved; the new milestone uses the owned entry point described in the adapter guide.
+
 ## Tested scope
 
 - Two requesters, one globally ordered request at a time, round-robin selection when both request together.
