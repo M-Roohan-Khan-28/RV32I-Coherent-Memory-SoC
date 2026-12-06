@@ -4,7 +4,7 @@ This repository preserves the [Talib reference project](https://github.com/sha1k
 
 ## Deterministic UVM/SVA extension
 
-The [new owned verification adapter](docs/DETERMINISTIC_UVM_SVA.md) independently checks the bounded memory/bridge/core contract and preserves all seven original baselines. Its accepted detached candidate passed executor 32/32, integration 35/35 and 46/46 required substeps. Merged-source closeout is pending. The historical baseline launcher below remains preserved; the new milestone uses the owned entry point described in the adapter guide.
+The [new owned verification adapter](docs/DETERMINISTIC_UVM_SVA.md) independently checks the bounded memory/bridge/core contract and preserves all seven original baselines. Its accepted fresh detached merged-source run passed executor 32/32, integration 35/35 and 46/46 required substeps at AMBA merge `7d9ddd743248532fb390c48d6dff6425803e4492`, with actual enclosing exits 0. The historical baseline launcher below remains preserved; the new milestone uses the owned entry point described in the adapter guide.
 
 ## Tested scope
 
